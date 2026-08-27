@@ -4,7 +4,8 @@ let inscrito = true;
 function mifuncion(parametro){
     var texto;
     if(parametro > texto){
-        texto = true
+        for(parametro >= 10; parametro++;)
+            parametro = true
     }else{
         texto = false
     }
